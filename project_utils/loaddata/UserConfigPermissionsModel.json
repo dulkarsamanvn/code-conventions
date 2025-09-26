@@ -1,0 +1,197 @@
+[
+  {
+    "model": "permissions.userconfigpermissionsmodel",
+    "pk": "0580c888-7e87-11f0-bb9c-00155d4d8337",
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-08-21T12:04:42.651Z",
+      "core_generic_updated_at": "2025-08-21T12:04:42.651Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "Buckets Management",
+      "description": null,
+      "icons": null,
+      "parent_permission": "e34ab39b-7e85-11f0-908a-00155d4d8337"
+    }
+  },
+  {
+    "model": "permissions.userconfigpermissionsmodel",
+    "pk": "094b8491-7e86-11f0-baf7-00155d4d8337",
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-08-21T11:57:39.516Z",
+      "core_generic_updated_at": "2025-08-21T11:57:39.516Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "Product Management",
+      "description": null,
+      "icons": null,
+      "parent_permission": "e34ab39b-7e85-11f0-908a-00155d4d8337"
+    }
+  },
+  {
+    "model": "permissions.userconfigpermissionsmodel",
+    "pk": "0ec80778-7e87-11f0-8ea7-00155d4d8337",
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-08-21T12:04:58.217Z",
+      "core_generic_updated_at": "2025-08-21T12:04:58.217Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "Cycles Management",
+      "description": null,
+      "icons": null,
+      "parent_permission": "e34ab39b-7e85-11f0-908a-00155d4d8337"
+    }
+  },
+  {
+    "model": "permissions.userconfigpermissionsmodel",
+    "pk": "122a33bc-7e98-11f0-9ad3-00155d4d8337",
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-08-21T14:06:45.339Z",
+      "core_generic_updated_at": "2025-08-21T16:41:41.025Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "Manage Sub-area",
+      "description": null,
+      "icons": null,
+      "parent_permission": "1b11da24-7e87-11f0-a3ad-00155d4d8337"
+    }
+  },
+  {
+    "model": "permissions.userconfigpermissionsmodel",
+    "pk": "1b11da24-7e87-11f0-a3ad-00155d4d8337",
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-08-21T12:05:18.832Z",
+      "core_generic_updated_at": "2025-08-26T09:30:10.961Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "Region Configurations",
+      "description": "Manage field operations",
+      "icons": "https://objectstore.e2enetworks.net/sigmatech/c71e1741-ae1a-47a8-b56b-b852e9b72038_region-permission.svg",
+      "parent_permission": null
+    }
+  },
+  {
+    "model": "permissions.userconfigpermissionsmodel",
+    "pk": "1ff5e6a0-7e98-11f0-949f-00155d4d8337",
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-08-21T14:07:08.482Z",
+      "core_generic_updated_at": "2025-08-26T09:31:02.455Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "User Management",
+      "description": "Create and manage user roles",
+      "icons": "https://objectstore.e2enetworks.net/sigmatech/1b700e75-bda5-4633-8a52-514e995414e7_user-permission.svg",
+      "parent_permission": null
+    }
+  },
+  {
+    "model": "permissions.userconfigpermissionsmodel",
+    "pk": "314c6768-7e87-11f0-983c-00155d4d8337",
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-08-21T12:05:56.127Z",
+      "core_generic_updated_at": "2025-08-21T12:05:56.127Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "Manage Regions",
+      "description": null,
+      "icons": null,
+      "parent_permission": "1b11da24-7e87-11f0-a3ad-00155d4d8337"
+    }
+  },
+  {
+    "model": "permissions.userconfigpermissionsmodel",
+    "pk": "3548b721-7e98-11f0-aa67-00155d4d8337",
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-08-21T14:07:44.259Z",
+      "core_generic_updated_at": "2025-08-21T14:07:44.259Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "User Accounts",
+      "description": null,
+      "icons": null,
+      "parent_permission": "1ff5e6a0-7e98-11f0-949f-00155d4d8337"
+    }
+  },
+  {
+    "model": "permissions.userconfigpermissionsmodel",
+    "pk": "3d7832c3-7e87-11f0-bf35-00155d4d8337",
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-08-21T12:06:16.548Z",
+      "core_generic_updated_at": "2025-08-21T12:06:16.548Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "Manage Zones",
+      "description": null,
+      "icons": null,
+      "parent_permission": "1b11da24-7e87-11f0-a3ad-00155d4d8337"
+    }
+  },
+  {
+    "model": "permissions.userconfigpermissionsmodel",
+    "pk": "476b848b-7e87-11f0-8cae-00155d4d8337",
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-08-21T12:06:33.241Z",
+      "core_generic_updated_at": "2025-08-21T12:06:33.241Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "Manage City/Area",
+      "description": null,
+      "icons": null,
+      "parent_permission": "1b11da24-7e87-11f0-a3ad-00155d4d8337"
+    }
+  },
+  {
+    "model": "permissions.userconfigpermissionsmodel",
+    "pk": "4ee83a8a-7e87-11f0-9c0f-00155d4d8337",
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-08-21T12:06:45.802Z",
+      "core_generic_updated_at": "2025-08-21T12:06:45.802Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "Manage Pin Codes",
+      "description": null,
+      "icons": null,
+      "parent_permission": "1b11da24-7e87-11f0-a3ad-00155d4d8337"
+    }
+  },
+  {
+    "model": "permissions.userconfigpermissionsmodel",
+    "pk": "e34ab39b-7e85-11f0-908a-00155d4d8337",
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-08-21T11:56:35.756Z",
+      "core_generic_updated_at": "2025-08-28T10:25:11.536Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "Process Configurations",
+      "description": "Banking and file uploads",
+      "icons": "https://objectstore.e2enetworks.net/sigmatech/f09f6a32-2c9f-4a69-ad31-654ba5f1bb56_process-permission.svg",
+      "parent_permission": null
+    }
+  },
+  {
+    "model": "permissions.userconfigpermissionsmodel",
+    "pk": "ec9f6145-7e85-11f0-83dd-00155d4d8337",
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-08-21T11:56:51.415Z",
+      "core_generic_updated_at": "2025-08-21T11:57:22.159Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "Process Management",
+      "description": null,
+      "icons": null,
+      "parent_permission": "e34ab39b-7e85-11f0-908a-00155d4d8337"
+    }
+  }
+]

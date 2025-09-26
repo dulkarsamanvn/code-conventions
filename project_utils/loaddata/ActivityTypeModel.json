@@ -1,0 +1,212 @@
+[
+  {
+    "model": "activity_monitoring.activitytypemodel",
+    "pk": "01d058d1-a1e6-44b8-bb2c-a843673dc2f2",
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-08-11T05:36:45.562Z",
+      "core_generic_updated_at": "2025-08-28T10:20:44.724Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "CONFIGURATION_PRODUCT_ACTIVITY_LOG",
+      "lable": "Manage product",
+      "linked_entity": "5a1ab9f9-84ba-4ef4-b1e6-6e98e42ed6ef"
+    }
+  },
+  {
+    "model": "activity_monitoring.activitytypemodel",
+    "pk": "1108481d-9cc8-442c-a0e7-636299886009",
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-08-22T09:51:19.387Z",
+      "core_generic_updated_at": "2025-08-22T09:51:19.387Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "CONFIGURATION_ZONE_ACTIVITY_LOG",
+      "lable": "Manage Zones",
+      "linked_entity": "0c50dc41-6565-40d2-8f3d-7a2b6fc5d0bb"
+    }
+  },
+  {
+    "model": "activity_monitoring.activitytypemodel",
+    "pk": "1196ea70-cfc8-48f8-8bfd-af1932bf10f1",
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-08-11T06:38:39.552Z",
+      "core_generic_updated_at": "2025-08-28T10:20:35.472Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "CONFIGURATION_BUCKET_ACTIVITY_LOG",
+      "lable": "Manage bucket",
+      "linked_entity": "5a1ab9f9-84ba-4ef4-b1e6-6e98e42ed6ef"
+    }
+  },
+  {
+    "model": "activity_monitoring.activitytypemodel",
+    "pk": "3a652da1-23e3-4baf-a332-421f0a9fdccb",
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-08-22T09:52:44.669Z",
+      "core_generic_updated_at": "2025-08-22T09:52:44.669Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "CONFIGURATION_AREA_ACTIVITY_LOG",
+      "lable": "Manage Sub-area",
+      "linked_entity": "0c50dc41-6565-40d2-8f3d-7a2b6fc5d0bb"
+    }
+  },
+  {
+    "model": "activity_monitoring.activitytypemodel",
+    "pk": "517563ad-8a20-45cf-b472-d83cdbcdd9d1",
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-08-22T09:50:54.552Z",
+      "core_generic_updated_at": "2025-08-22T09:50:54.552Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "CONFIGURATION_REGION_ACTIVITY_LOG",
+      "lable": "Manage Region",
+      "linked_entity": "0c50dc41-6565-40d2-8f3d-7a2b6fc5d0bb"
+    }
+  },
+  {
+    "model": "activity_monitoring.activitytypemodel",
+    "pk": "5ad31af9-7642-4fa0-bcb6-68ae4b9b03bc",
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-08-21T17:08:41.222Z",
+      "core_generic_updated_at": "2025-08-29T06:07:19.634Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "USER_UPDATE_ACTIVITY_LOG",
+      "lable": "Manage user",
+      "linked_entity": "7c07f05f-6a33-4d5c-8fdd-6f5e78ebea35"
+    }
+  },
+  {
+    "model": "activity_monitoring.activitytypemodel",
+    "pk": "5e98ccdd-a87d-4f41-aeff-f3f97569c81e",
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-08-22T09:52:01.657Z",
+      "core_generic_updated_at": "2025-08-22T09:52:01.657Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "CONFIGURATION_PINCODE_ACTIVITY_LOG",
+      "lable": "Manage Pin Codes",
+      "linked_entity": "0c50dc41-6565-40d2-8f3d-7a2b6fc5d0bb"
+    }
+  },
+  {
+    "model": "activity_monitoring.activitytypemodel",
+    "pk": "62c69e18-6879-41a2-9119-8bfa547a4ccf",
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-08-21T17:14:20.081Z",
+      "core_generic_updated_at": "2025-08-28T10:20:18.737Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "USER_PERMISSION_ASSIGNMENT_ACTIVITY_LOG",
+      "lable": "User reassignment",
+      "linked_entity": "7c07f05f-6a33-4d5c-8fdd-6f5e78ebea35"
+    }
+  },
+  {
+    "model": "activity_monitoring.activitytypemodel",
+    "pk": "64a4c107-1e5c-4397-bff1-196d4f76befb",
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-08-22T09:51:39.794Z",
+      "core_generic_updated_at": "2025-08-22T09:51:39.794Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "CONFIGURATION_CITY_ACTIVITY_LOG",
+      "lable": "Manage City/Area",
+      "linked_entity": "0c50dc41-6565-40d2-8f3d-7a2b6fc5d0bb"
+    }
+  },
+  {
+    "model": "activity_monitoring.activitytypemodel",
+    "pk": "665c6e47-c272-40f5-b0c0-234f5322d3c0",
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-08-28T10:21:22.381Z",
+      "core_generic_updated_at": "2025-08-28T10:21:22.381Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "LOGOUT_ACTIVITY_LOG",
+      "lable": "User logged out",
+      "linked_entity": "d80d1e51-7118-488c-beb7-b0361860345c"
+    }
+  },
+  {
+    "model": "activity_monitoring.activitytypemodel",
+    "pk": "7c4e0add-3559-4376-a69c-67eeb13933f0",
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-08-26T09:46:00.510Z",
+      "core_generic_updated_at": "2025-08-29T06:07:14.263Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "CONFIGURATION_USER_MANAGEMENT_ACTIVITY_LOG",
+      "lable": "Manage user",
+      "linked_entity": "7c07f05f-6a33-4d5c-8fdd-6f5e78ebea35"
+    }
+  },
+  {
+    "model": "activity_monitoring.activitytypemodel",
+    "pk": "9ade90fb-24d3-4b23-8014-40a27813c92c",
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-08-10T12:01:57.267Z",
+      "core_generic_updated_at": "2025-08-28T10:19:38.482Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "CONFIGURATION_PROCESS_ACTIVITY_LOG",
+      "lable": "Manage Process",
+      "linked_entity": "5a1ab9f9-84ba-4ef4-b1e6-6e98e42ed6ef"
+    }
+  },
+  {
+    "model": "activity_monitoring.activitytypemodel",
+    "pk": "a6d7b1ac-8ace-4a1b-9c7b-a3f1ca06427e",
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-08-11T08:45:42.451Z",
+      "core_generic_updated_at": "2025-08-28T10:20:03.313Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "CONFIGURATION_MONTHLY_CYCLE_ACTIVITY_LOG",
+      "lable": "Manage monthly cycles",
+      "linked_entity": "5a1ab9f9-84ba-4ef4-b1e6-6e98e42ed6ef"
+    }
+  },
+  {
+    "model": "activity_monitoring.activitytypemodel",
+    "pk": "be8bde4c-aea5-4c5a-986c-5eaf83a3227b",
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-08-10T14:04:20.819Z",
+      "core_generic_updated_at": "2025-08-28T10:19:20.934Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "LOGIN_ACTIVITY_LOG",
+      "lable": "User logged in",
+      "linked_entity": "d80d1e51-7118-488c-beb7-b0361860345c"
+    }
+  },
+  {
+    "model": "activity_monitoring.activitytypemodel",
+    "pk": "f183af03-1349-4460-be7f-3225e6b27ba2",
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-08-11T08:48:20.051Z",
+      "core_generic_updated_at": "2025-08-22T09:43:07.031Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "CONFIGURATION_PRODUCT_ASSIGNMENT_ACTIVITY_LOG",
+      "lable": "Process Product Assignment",
+      "linked_entity": "5a1ab9f9-84ba-4ef4-b1e6-6e98e42ed6ef"
+    }
+  }
+]

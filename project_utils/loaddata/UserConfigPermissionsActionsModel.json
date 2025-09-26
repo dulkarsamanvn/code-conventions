@@ -1,0 +1,50 @@
+[
+  {
+    "model": "permissions.userconfigpermissionsactionsmodel",
+    "pk": "ba016594-7e85-11f0-a65c-00155d4d8337",
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-08-21T11:55:26.489Z",
+      "core_generic_updated_at": "2025-08-21T11:55:26.489Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "Add"
+    }
+  },
+  {
+    "model": "permissions.userconfigpermissionsactionsmodel",
+    "pk": "bd302d79-7e85-11f0-a17d-00155d4d8337",
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-08-21T11:55:31.828Z",
+      "core_generic_updated_at": "2025-08-21T11:55:31.828Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "Edit"
+    }
+  },
+  {
+    "model": "permissions.userconfigpermissionsactionsmodel",
+    "pk": "c4140337-7e85-11f0-8f61-00155d4d8337",
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-08-21T11:55:43.388Z",
+      "core_generic_updated_at": "2025-08-21T11:55:43.388Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "Activate"
+    }
+  },
+  {
+    "model": "permissions.userconfigpermissionsactionsmodel",
+    "pk": "c8161239-7e85-11f0-b8ae-00155d4d8337",
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-08-21T11:55:50.112Z",
+      "core_generic_updated_at": "2025-08-21T11:55:50.112Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "Inactivate"
+    }
+  }
+]

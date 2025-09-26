@@ -1,0 +1,50 @@
+[
+  {
+    "model": "manage_columns.coreutilsfeaturesmodel",
+    "pk": 3,
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-09-02T13:00:03.735Z",
+      "core_generic_updated_at": "2025-09-02T13:00:03.735Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "USER_MANAGEMENT",
+      "model_name": "user_config.user_auth.models.UserModel",
+      "view_name": "user_config.accounts.api.v1.user_management.views.UserManagementUserGenericAPIView",
+      "serializer": "user_config.accounts.api.v1.user_management.serializers.UserManagementUserListModelSerializer",
+      "is_active": true
+    }
+  },
+  {
+    "model": "manage_columns.coreutilsfeaturesmodel",
+    "pk": 4,
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-09-05T11:19:05.940Z",
+      "core_generic_updated_at": "2025-09-05T11:19:05.940Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "ALLOCATION_LIST",
+      "model_name": "store.operations.allocation_files.models.AllocationFileModel",
+      "view_name": "store.operations.allocation_files.v1.generics.views.AllocationFileGenericAPIView",
+      "serializer": "store.operations.allocation_files.v1.generics.serializers.AllocationFileListSerializer",
+      "is_active": true
+    }
+  },
+  {
+    "model": "manage_columns.coreutilsfeaturesmodel",
+    "pk": 5,
+    "fields": {
+      "status": "ACTIVATED",
+      "core_generic_created_at": "2025-09-08T10:19:43.005Z",
+      "core_generic_updated_at": "2025-09-08T10:23:01.522Z",
+      "core_generic_created_by": null,
+      "core_generic_updated_by": null,
+      "title": "CASE_ALLOCATION_LIST",
+      "model_name": "store.operations.case_management.models.CaseManagementCaseModel",
+      "view_name": "store.operations.case_management.v1.generics.views.CaseallocationGenericAPIView",
+      "serializer": "store.operations.case_management.v1.generics.serializers.CaseAllocationModelSerializer",
+      "is_active": true
+    }
+  }
+]
